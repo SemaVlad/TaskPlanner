@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	  <TargetFramework>net48</TargetFramework>
+	  <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\Sema.TaskPlanner.Domain.Models\Sema.TaskPlanner.Domain.Models.csproj" />
+
+		<ProjectReference Include="..\Sema.TaskPlanner.DataAccess.Abstractions\Sema.TaskPlanner.DataAccess.Abstractions.csproj" />
+	</ItemGroup>
+</Project>

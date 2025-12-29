@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Sema.TaskPlanner.Domain.Models\Sema.TaskPlanner.Domain.Models.csproj" />
+	  <ProjectReference Include="..\Sema.TaskPlanner.DataAccess.Abstractions\Sema.TaskPlanner.DataAccess.Abstractions.csproj" />
   </ItemGroup>
 
 </Project>
